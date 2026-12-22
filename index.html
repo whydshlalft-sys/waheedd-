@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="الموقع التعريفي لمدرسة الحسين بن علي الثانوية للبنين في الخليل، تأسست عام 1947.">
+  <meta name="theme-color" content="#102b4e">
+  <title>مدرسة الحسين بن علي الثانوية للبنين</title>
+  <style>
+    :root{--navy:#102b4e;--blue:#174b78;--gold:#d5ad62;--ink:#172536;--muted:#64748b;--paper:#f5f7fa}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.8}
+    a{color:inherit;text-decoration:none}.topbar{background:#0a1d34;color:#eaf1f8;text-align:center;padding:8px 16px;font-size:13px}
+    header{background:rgba(255,255,255,.97);position:sticky;top:0;z-index:10;box-shadow:0 4px 18px #0b25400e}
+    .nav{max-width:1120px;margin:auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:700;color:var(--navy)}
+    .seal{width:48px;height:48px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:22px}
+    .brand small{display:block;color:var(--muted);font-size:11px;font-weight:400}
+    nav{display:flex;gap:20px;flex-wrap:wrap;font-size:14px;color:#33465b}nav a:hover{color:#a77a2d}
+    .hero{background:linear-gradient(115deg,rgba(7,26,48,.94),rgba(19,64,99,.82)),radial-gradient(circle at 80% 20%,#557b99,transparent 45%);color:white;padding:86px 20px 78px;text-align:center;position:relative;overflow:hidden}
+    .hero:after{content:"";position:absolute;width:380px;height:380px;border:1px solid #ffffff20;border-radius:50%;left:-110px;top:-170px;box-shadow:0 0 0 35px #ffffff08,0 0 0 75px #ffffff05}
+    .hero-inner{max-width:900px;margin:auto;position:relative;z-index:1}.eyebrow{color:#f0d69e;letter-spacing:.5px;font-size:14px}
+    h1{font-size:clamp(30px,5vw,52px);line-height:1.35;margin:14px 0}.hero p{font-size:18px;color:#e1eaf2;max-width:700px;margin:0 auto 24px}
+    .pill{display:inline-block;border:1px solid #e3c17e;border-radius:999px;padding:6px 18px;color:#f4d99f;font-size:14px}
+    .actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{padding:11px 22px;border-radius:8px;background:var(--gold);color:#18283a;font-weight:700}.btn.outline{background:transparent;border:1px solid #ffffff80;color:white}
+    .stats{max-width:920px;margin:-28px auto 0;position:relative;z-index:2;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding:0 18px}
+    .stat{background:white;border-radius:14px;padding:18px;text-align:center;box-shadow:0 10px 30px #122c4810}.stat strong{display:block;font-size:25px;color:var(--blue)}.stat span{font-size:13px;color:var(--muted)}
+    main{max-width:1120px;margin:auto;padding:50px 20px}.section{margin:0 0 46px}.section-head{text-align:center;margin-bottom:24px}.section-head span{color:#a77a2d;font-size:13px;font-weight:bold}.section h2{font-size:27px;color:var(--navy);margin:4px 0}.section-head p{color:var(--muted);margin:0}
+    .about{display:grid;grid-template-columns:1.15fr .85fr;gap:24px;align-items:stretch}.panel{background:white;border-radius:16px;padding:26px;box-shadow:0 8px 26px #122c4809}.panel p{margin:0 0 12px}
+    .quote{background:linear-gradient(145deg,#153b61,#0b223d);color:white;border-radius:16px;padding:28px;display:flex;flex-direction:column;justify-content:center}.quote .mark{font-size:40px;color:var(--gold);line-height:1}.quote p{font-size:18px}.quote strong{color:#f0d69e}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:white;border:1px solid #e8edf2;border-radius:14px;padding:22px}.card .icon{font-size:26px}.card h3{margin:8px 0 5px;color:var(--navy);font-size:18px}.card p{margin:0;color:var(--muted);font-size:14px}
+    .gallery-note{background:#eaf0f5;border:1px dashed #9aafc2;border-radius:14px;padding:30px;text-align:center;color:#53677c}
+    .gallery-note strong{display:block;color:var(--navy);font-size:18px;margin-bottom:6px}
+    .contact{background:var(--navy);color:white;border-radius:18px;padding:30px;display:grid;grid-template-columns:1fr 1fr;gap:20px}.contact h2{color:white;margin-top:0}.contact p{color:#d8e3ed;margin:6px 0}
+    footer{background:#091a2d;color:#c5d2df;text-align:center;padding:22px 16px;font-size:13px}
+    @media(max-width:760px){.nav{align-items:flex-start}.nav nav{display:none}.about,.contact{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.stats{grid-template-columns:1fr}.hero{padding:64px 18px}.stat{padding:12px}}
+  </style>
+</head>
+<body>
+  <div class="topbar">صرحٌ تعليميّ عريق في قلب مدينة الخليل · منذ عام 1947</div>
+  <header>
+    <div class="nav">
+      <a class="brand" href="#home"><span class="seal">ح</span><span>مدرسة الحسين بن علي<small>الثانوية للبنين</small></span></a>
+      <nav>
+        <a href="#about">عن المدرسة</a><a href="#message">كلمة المدرسة</a><a href="#values">رسالتنا</a><a href="#gallery">معرض الصور</a><a href="#contact">اتصل بنا</a>
+      </nav>
+    </div>
+  </header>
+  <section class="hero" id="home">
+    <div class="hero-inner">
+      <span class="pill">تأسست عام 1947</span>
+      <h1>مدرسة الحسين بن علي<br>الثانوية للبنين</h1>
+      <p>منارة علمٍ وعطاء، ومسيرة تربوية راسخة تُعِدّ الأجيال بالعلم والقيم والانتماء، نحو مستقبلٍ مشرق.</p>
+      <div class="actions"><a class="btn" href="#about">اكتشف مدرستنا</a><a class="btn outline" href="#contact">معلومات التواصل</a></div>
+    </div>
+  </section>
+  <div class="stats">
+    <div class="stat"><strong>1947</strong><span>عام التأسيس</span></div>
+    <div class="stat"><strong>الخليل</strong><span>مدينة العلم والتاريخ</span></div>
+    <div class="stat"><strong>تعليم · تربية · تميّز</strong><span>قيم نعتز بها</span></div>
+  </div>
+  <main>
+    <section class="section" id="about">
+      <div class="section-head"><span>نبذة تعريفية</span><h2>عن المدرسة</h2><p>تاريخ عريق وطموح متجدد</p></div>
+      <div class="about">
+        <div class="panel">
+          <p>تُعدّ مدرسة الحسين بن علي الثانوية للبنين من الصروح التعليمية العريقة في مدينة الخليل، إذ انطلقت مسيرتها عام 1947، لتواصل دورها في خدمة العلم والتعليم وبناء الأجيال.</p>
+          <p>وتحرص المدرسة على توفير بيئة تعليمية وتربوية محفّزة، تجمع بين التحصيل العلمي، وتنمية الشخصية، وتعزيز روح المسؤولية والانتماء، بما يسهم في إعداد طلبة قادرين على خدمة مجتمعهم وصناعة مستقبلهم.</p>
+          <p>تعمل المدرسة بروح الفريق الواحد، وبجهود إدارتها وهيئتها التعليمية، على ترسيخ قيم الاحترام والاجتهاد والإبداع.</p>
+        </div>
+        <aside class="quote" id="message"><span class="mark">“</span><p>أبناؤنا الطلبة هم أمل المستقبل، وبالعلم والعمل والأخلاق نبني الإنسان ونرتقي بالمجتمع. نسعى معاً إلى مدرسة آمنة ومحفّزة، يكون فيها التميّز هدفاً، والاحترام أساساً، والنجاح ثمرةً للجد والاجتهاد.</p><strong>مدير المدرسة: الأستاذ سلطان الجعبري</strong></aside>
+      </div>
+    </section>
+    <section class="section" id="values">
+      <div class="section-head"><span>رؤيتنا ورسالتنا</span><h2>ما نؤمن به</h2><p>قيم تشكّل أساس رحلتنا التعليمية</p></div>
+      <div class="cards">
+        <article class="card"><div class="icon">🎓</div><h3>التميّز الأكاديمي</h3><p>تعزيز حبّ المعرفة، وتنمية مهارات التفكير والتعلّم المستمر.</p></article>
+        <article class="card"><div class="icon">🤝</div><h3>القيم والانتماء</h3><p>ترسيخ الاحترام والانضباط والتعاون والمسؤولية المجتمعية.</p></article>
+        <article class="card"><div class="icon">🌱</div><h3>بناء الشخصية</h3><p>رعاية مواهب الطلبة، وتشجيع المبادرة والإبداع والثقة بالنفس.</p></article>
+      </div>
+    </section>
+    <section class="section" id="gallery">
+      <div class="section-head"><span>من ذاكرة المدرسة</span><h2>معرض الصور والأنشطة</h2><p>مساحة لعرض مرافق المدرسة وفعالياتها وإنجازات طلبتها</p></div>
+      <div class="gallery-note"><strong>سيُضاف معرض الصور هنا</strong>أرسل الصور الأصلية للمدرسة لاحقاً، وسنرتبها في معرض أنيق مع وصف لكل صورة.</div>
+    </section>
+    <section class="section" id="contact">
+      <div class="contact">
+        <div><h2>يسعدنا تواصلكم</h2><p>للاستفسارات والمتابعة، يمكنكم زيارة المدرسة في موقعها بمدينة الخليل.</p></div>
+        <div><p><strong>العنوان:</strong> الخليل، شارع عين سارة، بجانب ملعب الحسين الدولي.</p><p><strong>مدير المدرسة:</strong> الأستاذ سلطان الجعبري.</p><p><strong>عام التأسيس:</strong> 1947.</p></div>
+      </div>
+    </section>
+  </main>
+  <footer>© <span id="year"></span> مدرسة الحسين بن علي الثانوية للبنين · جميع الحقوق محفوظة</footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
